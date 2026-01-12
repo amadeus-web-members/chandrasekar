@@ -1,0 +1,19 @@
+#key	value
+name	V Chandrasekar
+byline	Worldview Explorations
+iconName	V Chandrasekar
+footer-message	Being Curious & Seeking Clarity
+siteMenuName	VC's World
+year	2000
+
+|~~~	sys
+safeName	v-chandrasekar
+sections	articles, 2026
+local-url	http://localhost/people/chandrasekar/
+live-url	https://people.amadeusweb.world/chandrasekar/
+cloneAt	people
+
+|~~~	listings
+tags	pacifist, thinker, curious
+categorized-as	Person
+joined	Jan 2019
