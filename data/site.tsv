@@ -9,11 +9,10 @@ year	2000
 |~~~	sys
 safeName	v-chandrasekar
 sections	articles, 2026
-local-url	http://localhost/people/chandrasekar/
-live-url	https://people.amadeusweb.world/chandrasekar/
-cloneAt	people
+local-url	http://localhost/chandrasekar/
+live-url	https://amadeusweb.world/chandrasekar/
+showIn	people
 
 |~~~	listings
 tags	pacifist, thinker, curious
-categorized-as	Person
 joined	Jan 2019
